@@ -1,5 +1,7 @@
 # Product Build Copilot
 
+> **🚧 Work in progress.** This plugin is still being built and tested. Behavior, commands and the spec format may change.
+
 A Claude Code / Cursor plugin for **product engineers**: engineers who own a feature from the product decision to the shipped code, on any stack. Before you build, it reads the Figma design, your written brief and your codebase, asks you about everything they leave out (product and engineering), and writes the answers into one spec you build from.
 
 It never writes app code.
