@@ -1,13 +1,12 @@
 # Feature: Saved Items
 
-> Example of a `ready` spec, written by a product manager from a short brief and a Figma flow. Not from a real project.
+> Example of a `ready` spec, written by a product engineer from a short brief, a Figma flow and the existing codebase. Not from a real project.
 
 | Field | Value |
 |-------|-------|
 | Status | ready |
 | Kind | new |
-| Prepared by | product manager |
-| Sources | Figma `https://www.figma.com/design/<file>/<name>?node-id=<node>` · Brief (pasted) |
+| Sources | Figma `https://www.figma.com/design/<file>/<name>?node-id=<node>` · Brief (pasted) · Codebase |
 | Platforms | iOS, Android, web |
 | Related specs | item-detail |
 | Last updated | 2026-01-15 |
@@ -75,7 +74,10 @@ Let people keep items they want to come back to, so more of them return within a
 
 ## Data and integrations
 
-- Left to engineering; see open questions.
+- Saved items are stored on the user's account, so they sync across devices.
+- New endpoints: save, unsave, and a paged list of saved items. The item detail screen already loads the item, so it only needs the saved flag added to its response.
+- Saving is optimistic: the button fills in at once and reverts with "Couldn't save. Try again." if the request fails.
+- No offline saving in this release; the button shows the error message when there is no connection.
 
 ## Analytics and success measures
 
@@ -93,4 +95,5 @@ Let people keep items they want to come back to, so more of them return within a
 ## Open questions
 
 - [x] Should removing an item ask for confirmation? → No, Undo is enough (Product, 2026-01-14).
-- [x] Do saved items sync across devices? → Yes, they are stored on the account (Engineering, 2026-01-15).
+- [x] Do saved items sync across devices? → Yes, stored on the account (Engineering, 2026-01-15).
+- [x] Can the item service tell us when an item is deleted? → Yes, it sends an event; we drop the saved row (Item service team, 2026-01-15).

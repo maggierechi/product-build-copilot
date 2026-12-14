@@ -1,7 +1,7 @@
 {
   "name": "product-build-copilot",
   "version": "1.0.0",
-  "description": "Interviews a feature from a Figma flow or a written brief for gaps and edge cases, and writes an agreed spec. For product managers and product engineers. No code.",
+  "description": "Interviews a feature from a Figma flow or a written brief for gaps and edge cases, and writes an agreed spec. For product engineers. No code.",
   "author": { "name": "Megi" },
   "keywords": ["product", "spec", "prd", "interview", "edge-cases", "figma"]
 }

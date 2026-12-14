@@ -4,7 +4,6 @@
 |-------|-------|
 | Status | draft \| ready |
 | Kind | new \| change |
-| Prepared by | product manager \| product engineer |
 | Sources | Figma `<url>` · Brief `<link or "pasted">` · Codebase |
 | Platforms | |
 | Related specs | |
@@ -68,7 +67,7 @@ Long names, long lists, large numbers, and other content the design or brief doe
 
 ## Data and integrations
 
-What is loaded, stored or sent, and which services are involved. A product manager can leave this to the open questions.
+What is loaded, stored or sent, which services and existing code are involved, and what happens when they fail.
 
 -
 

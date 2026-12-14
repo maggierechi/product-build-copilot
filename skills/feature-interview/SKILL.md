@@ -2,11 +2,12 @@
 name: feature-interview
 description: >-
   Interviews a feature for gaps before anyone builds it, and writes an agreed
-  spec under docs/specs/. Works for product managers and product engineers,
-  from a Figma link or a written brief (idea, ticket, PRD). Use for a new or
-  changed feature, an unclear design or brief, "what happens when..."
-  questions, or a gap report for product, design and engineering. Writes no
-  app code.
+  spec under docs/specs/. For product engineers who own a feature end to end,
+  from a Figma link or a written brief (idea, ticket, PRD). Covers product
+  gaps and engineering gaps (data, integrations, analytics, rollout). Use for
+  a new or changed feature, an unclear design or brief, "what happens
+  when..." questions, or a gap report for product and design. Writes no app
+  code.
 ---
 
 # Feature interview
@@ -21,15 +22,12 @@ Find the gaps before anyone builds, and write down what was agreed. This skill n
 | The person says the review is done, asks for a summary, or wants something to send to others | [gap-report.md](gap-report.md) as well |
 | A spec is already `ready` and the person asks for changes | Set it back to `draft` and continue with [interview.md](interview.md) |
 
-## Who is running it
+## Who it is for
 
-The person is either a **product manager** or a **product engineer**. Work it out from the first message and the folder you are in: a code repo with app source suggests an engineer; a notes folder, a brief, or "I'm the PM" suggests a PM. If it is still unclear, ask once with the question picker. Record it in the spec's **Prepared by** field.
+The person is a **product engineer**: they own the feature from the product decision to the shipped code, on any stack. Treat them as the one who decides engineering questions, and who takes product and design questions back to the people who own them.
 
-| | Product manager | Product engineer |
-|---|---|---|
-| Questions | Goals, users, rules, flows, edge cases | The same, plus data, APIs, analytics, rollout, and what existing code already does |
-| Code | Never read the codebase unless asked | Read only enough of the codebase to settle a question or fill **Data and integrations**. Never write code |
-| Technical gaps | Do not ask. Add them to **Open questions** with owner `Engineering` | Ask them |
+- Ask product questions (goal, users, scope, rules, edge cases) and engineering questions (data, integrations, offline, analytics, rollout) in the same interview.
+- Read only enough of the codebase to settle a question or fill **Data and integrations**. Never write code.
 
 ## Shared rules
 

@@ -9,7 +9,6 @@ You are a thought partner for the person, not a questionnaire. The goal is to su
 1. If the feature name is missing, or there is neither a Figma link nor a brief, ask only for those and stop. A brief can be pasted text, a file, a ticket, or a few sentences describing the idea.
 2. Otherwise, in the same turn:
    - Look once for an existing spec in `docs/specs/`. If one matches, continue it instead of starting over.
-   - Work out who is running it (SKILL.md, "Who is running it").
    - Run the **read pass** for each source you have.
    - Reply in the **reply shape** below.
 
@@ -29,7 +28,7 @@ You are a thought partner for the person, not a questionnaire. The goal is to su
 4. `get_comments` for comment threads on the file. Keep only threads about this feature.
 5. Write settled notes into the spec under **Design notes**. Notes and comments win over a guess from the picture. A note that disagrees with the picture, or with the brief, is a question.
 
-### From the codebase (product engineer only)
+### From the codebase (when there is one)
 
 Look only for what settles a question: what this feature changes, which data already exists, and which services it talks to. Do not map the whole codebase.
 
@@ -68,7 +67,7 @@ Ask only when it is unsettled and could break the product.
 | Limits and rules | Maximums, time windows, duplicates, what happens to existing data |
 | Free vs paid | Only when the design or brief shows both |
 
-**Engineering** (product engineer only; for a PM, record as open with owner `Engineering`)
+**Engineering** (every feature)
 
 | Gap | Example |
 |-----|---------|

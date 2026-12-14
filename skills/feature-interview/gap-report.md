@@ -1,9 +1,6 @@
 # Gap Analysis Report
 
-Write this when the person says the review is done or asks for a summary. It is what they send to close what the interview could not settle:
-
-- A product manager sends it to design and engineering.
-- A product engineer sends it to product and design.
+Write this when the person says the review is done or asks for a summary. It is what the product engineer sends to product, design, and any other team the feature depends on, to close what the interview could not settle.
 
 It does not replace the spec. Do not paste the chat log.
 
@@ -30,6 +27,4 @@ No proposed solutions here, and none of these in the Part 1 table.
 
 ## Part 3: Open Engineering Questions
 
-A numbered list for data, integrations, analytics, rollout, and other technical decisions. Same format as Part 2, with **Owner:** Engineering.
-
-Write this part when the person is a product manager, or when a product engineer left technical items open.
+A numbered list for technical decisions the product engineer could not make alone: an API owned by another team, a platform limit, a security or data review. Same format as Part 2, with the owning team as **Owner:**.
