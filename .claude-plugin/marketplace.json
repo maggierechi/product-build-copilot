@@ -1,0 +1,11 @@
+{
+  "name": "product-build-copilot",
+  "owner": { "name": "Megi" },
+  "plugins": [
+    {
+      "name": "product-build-copilot",
+      "source": "./",
+      "description": "Interview a feature from Figma or a brief for gaps, and write the agreed spec."
+    }
+  ]
+}
